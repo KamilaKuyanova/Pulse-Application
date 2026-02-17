@@ -1,0 +1,16 @@
+{
+  "file_name": "src/app/components/InsightCard.tsx",
+  "revision_id": "9b47f587-7667-48fa-9901-2991273d1656",
+  "metadata": {
+    "timestamp": "2026-02-08T22:07:54.280323",
+    "type": "cache_version",
+    "source": "ToolTextFileEdit",
+    "size": 1569,
+    "is_reverted": false,
+    "git_branch_name": "",
+    "agent_name": "Cody",
+    "description": ""
+  },
+  "content": "import { motion, AnimatePresence } from \"motion/react\";\nimport { GlassCard } from \"./GlassComponents\";\nimport { Sparkles } from \"lucide-react\";\n\ninterface InsightCardProps {\n  text: string;\n  isVisible: boolean;\n  onDismiss: () => void;\n  color?: string;\n}\n\nexport function InsightCard({ text, isVisible, onDismiss, color = \"#A78BFA\" }: InsightCardProps) {\n  return (\n    <AnimatePresence>\n      {isVisible && (\n        <motion.div\n          initial={{ opacity: 0, y: 20, scale: 0.9 }}\n          animate={{ opacity: 1, y: 0, scale: 1 }}\n          exit={{ opacity: 0, y: 10, scale: 0.95 }}\n          transition={{ type: \"spring\", stiffness: 300, damping: 25 }}\n          className=\"absolute bottom-24 left-6 right-6 z-40 cursor-pointer\"\n          onClick={onDismiss}\n          whileTap={{ scale: 0.98 }}\n        >\n          <GlassCard intensity=\"strong\" className=\"p-4 flex items-center gap-3 relative overflow-hidden\">\n            {/* Accent line */}\n            <div \n              className=\"absolute left-0 top-0 bottom-0 w-1\" \n              style={{ background: color }} \n            />\n            \n            <div \n              className=\"w-8 h-8 rounded-full flex items-center justify-center shrink-0\"\n              style={{ background: `${color}20` }}\n            >\n              <Sparkles className=\"w-4 h-4\" style={{ color }} />\n            </div>\n            \n            <p className=\"text-sm font-light text-gray-700 leading-snug\">\n              {text}\n            </p>\n          </GlassCard>\n        </motion.div>\n      )}\n    </AnimatePresence>\n  );\n}\n",
+  "saved_at": "2026-02-08T22:07:54.280333"
+}

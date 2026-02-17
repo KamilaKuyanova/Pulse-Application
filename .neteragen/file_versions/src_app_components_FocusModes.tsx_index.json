@@ -1,0 +1,61 @@
+{
+  "file_name": "src/app/components/FocusModes.tsx",
+  "revisions": [
+    {
+      "revision_id": "ae8be659-530b-4b9a-af9d-827c6f565429",
+      "metadata": {
+        "timestamp": "2026-02-06T03:01:55.141918",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 5659,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-06T03:01:55.142908"
+    },
+    {
+      "revision_id": "be52c964-6001-4cf8-9b98-823fe32e3d3b",
+      "metadata": {
+        "timestamp": "2026-02-06T03:01:45.617343",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 5887,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-06T03:01:45.627355"
+    },
+    {
+      "revision_id": "7e41e2b2-fa19-4bf8-a123-18ad9f2f8fa1",
+      "metadata": {
+        "timestamp": "2026-02-06T03:01:11.573297",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 5880,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-06T03:01:11.579453"
+    },
+    {
+      "revision_id": "fc0a591f-70f2-44ae-a36a-ba7a889e9d92",
+      "metadata": {
+        "timestamp": "2026-02-06T03:01:11.560882",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 5791,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": null
+      },
+      "saved_at": "2026-02-06T03:01:11.562293"
+    }
+  ]
+}

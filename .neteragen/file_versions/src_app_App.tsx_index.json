@@ -1,0 +1,117 @@
+{
+  "file_name": "src/app/App.tsx",
+  "revisions": [
+    {
+      "revision_id": "677ac419-0a9f-4636-9c98-e8d3a5c162a8",
+      "metadata": {
+        "timestamp": "2026-02-08T22:30:12.558909",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 11374,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-08T22:30:12.560804"
+    },
+    {
+      "revision_id": "7c1f83c2-90a8-4cfa-99e1-e5baa4ee026d",
+      "metadata": {
+        "timestamp": "2026-02-08T22:30:05.368917",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 11376,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-08T22:30:05.371427"
+    },
+    {
+      "revision_id": "7b03879b-4439-4d79-8ad0-838caa9d780b",
+      "metadata": {
+        "timestamp": "2026-02-08T22:22:10.636941",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 11380,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-08T22:22:10.638023"
+    },
+    {
+      "revision_id": "2c015b21-8ec0-4617-86fe-5bcc690ecbdb",
+      "metadata": {
+        "timestamp": "2026-02-08T22:09:17.368697",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 10482,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-08T22:09:17.369946"
+    },
+    {
+      "revision_id": "2d6dcbfc-8d53-4e43-bec8-976e16b35814",
+      "metadata": {
+        "timestamp": "2026-02-06T03:02:49.837370",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 9486,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-06T03:02:49.846153"
+    },
+    {
+      "revision_id": "79cad845-009f-4b76-be68-7b1bef109745",
+      "metadata": {
+        "timestamp": "2026-02-06T03:02:08.613577",
+        "type": "cache_version",
+        "source": "file_modified",
+        "size": 9081,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": "File modified"
+      },
+      "saved_at": "2026-02-06T03:02:08.613982"
+    },
+    {
+      "revision_id": "20eb1d99-f3c8-4cc9-86a0-0004787b20bc",
+      "metadata": {
+        "timestamp": "2026-02-06T03:02:08.533620",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 9026,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-06T03:02:08.543636"
+    },
+    {
+      "revision_id": "2c2e7f7d-5d33-4257-97f2-1d998f7da110",
+      "metadata": {
+        "timestamp": "2026-02-06T03:01:30.738839",
+        "type": "cache_version",
+        "source": "ToolTextFileEdit",
+        "size": 9014,
+        "is_reverted": false,
+        "git_branch_name": "",
+        "agent_name": "Cody",
+        "description": ""
+      },
+      "saved_at": "2026-02-06T03:01:30.740842"
+    }
+  ]
+}
